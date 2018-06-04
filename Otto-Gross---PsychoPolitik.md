@@ -1,17 +1,19 @@
 ## Politisches Bewusstsein und Psycho-Analyse seit 100 Jahren: Otto Gross
 
-Vor 100 Jahren begann die Forschung an der Psyche, systematisiert durch Sigmund Freud und seinen Umkreis in Wien, der durchaus sehr politisch orientiert war. Nach Anfeindungen aus der etablierten Ärzteschaft wurde er vorsichtiger.
+Vor gut 100 Jahren begann die Forschung an der Psyche, systematisiert durch Sigmund Freud und seinen Umkreis in Wien, der durchaus sehr politisch orientiert war, auch öffentliches Thema zu werden. Nach Anfeindungen aus der etablierten Ärzteschaft wurden Freud und die Kollegen in der Psychoanalytischen Gesellschaft vorsichtiger.
 
-Otto Gross, Freund von Erich Mühsam, der ihm eine Zeitschrift finanzieren wollte, war einer der hoffnungsvollen Schüler Freuds, der sich quer durch die Szenen bewegte und seine Forschung auch in den Cafehäusern in Schwabing und am Monte Verità betrieb, die Folgen der Freien Liebe bearbeitete und bevor er in die Folgen des ärztlich fast üblichen Morphins geriet.
+Otto Gross, Freund von Johannes Nohl und Erich Mühsam, der ihm eine Zeitschrift finanzieren wollte, war einer der hoffnungsvollen Schüler Freuds, der sich quer durch die Szenen bewegte und seine Forschung auch in den Cafehäusern in Schwabing und am Monte Verità betrieb, die Folgen der Freien Liebe bearbeitete und die Folgen des ärztlich fast üblichen Kokains zu entziehen versuchte. 
 
-Sein Vater, angesehener Kriminal-Jurist in Wien, ließ ihn in die Psychiatrie entführen, 
+Sein Vater, angesehener Kriminal-Jurist in Wien, ließ ihn 1913 in die Psychiatrie entführen, entmündigen und internieren, im Juli 1914 wurde er als genesen entlassen und arbeitete als Landsturm-Arzt.
+Ab 1915 war Gross Mitarbeiter der Zeitschrift Die freie Straße, zu der auch Max Herrmann-Neiße, Franz und Richard Oehring, Georg Schrimpf, Oskar Maria Graf und Elsa Schiemann beitrugen. 
 
 Politisches Bewusstsein war schon gut 50 Jahre vorher in den Kreisen der Studierenden erwacht: Die Ideen von Bakunin und Marx in der Diskussion, die Fragen der parlamentarischen Umsetzung des Sozialismus, während die Sozialdemokratie durch und gegen die Sozialisten-Gesetze und Gewerkschaftsverbote anwuchs.
 
 Die Frauenbewegung und die vielen pazifistischen Gruppen kämpften um ihre Rechte: Während die meisten Dienstboten noch nicht lesen und schreiben konnten, verbreiteten Magazine und Zeitschriften trotz der Zensur die Ideen der Gleichberechtigung. Die Psycho-Analyse war durch die Ärzteschaft natürlich erst mal der Oberschicht vorbehalten, doch wuchs um so mehr die öffentliche Spekulation in den Zeitungen. 
 
-Ein erster früher Schwarz-Weiß-Film entstand: "NERVEN". Dramatisch beleuchtete er die Überreizung der angespannten Zeit,  
+Ein erster früher Schwarz-Weiß-Film entstand: "NERVEN". Dramatisch beleuchtete er die Überreizung der angespannten Zeit, die Kämpfe der ArbeiterInnen und die Vorrechte der Besitzenden ... 
 
+„Otto Gross gehörte dem Kreis von Freuds abgefallenen Schülern an. Er stellte nicht die Sexualität, sondern deren Konfliktsmodelle (sic!) in das Zentrum der Psychoanalyse. Er war es, der die gesellschaftliche und politische Bedeutung der Psychoanalyse lange vor Wilhelm Reich in den Vordergrund gestellt hat. Er war der erste Gesellschaftskritiker unter den Psychoanalytikern.“[15]
 
 Wilhelm Reich und die Gestalt-GründerInnen blieben an der politischen Spur, die bis zur Kritischen Psychologie auch die Kritische Theorie prägte, in vielen Ländern wichtiger als der dogmatische Marxismus.
 
@@ -25,7 +27,9 @@ Magnetismus war für alle mesmerisierend: Das damalige Wort für elektrische Aus
 Nach Anfeindungen aus der etablierten Ärzteschaft wurde Freud vorsichtiger.
 
 Otto Gross, Freund von Erich Mühsam, der ihm eine Zeitschrift finanzieren wollte, war einer der hoffnungsvollen Schüler Freuds, der sich quer durch die Szenen bewegte und seine Forschung auch in den Cafehäusern in Schwabing und am Monte Verità betrieb, bevor er in die Folgen des ärztlich fast üblichen Morphins geriet.
-Mühsam besprach mit ihm seine Sorgen in der Liebe, wie er in seinen Tagebüchern schreibt und die Fragen der freien Liebe, bis er mit Zenzl etwas Halt, aber nie ganz die Ruhe fand.
+Mühsam besprach mit ihm seine Sorgen in der Liebe, wie er in seinen Tagebüchern schreibt und die Fragen der freien Liebe, bis er mit Zenzl etwas Halt, aber doch nie ganz die Ruhe fand.
+
+"Am 26. und 27. April 1908 fand in Salzburg der 1. Psychoanalytische Kongress statt. Hier kam es zu einem wenig beachteten, aber folgenschweren Konflikt: Otto Gross, der sich als einer von wenigen Psychiatern schon seit Jahren öffentlich für Sigmund Freuds Lehre eingesetzt hatte, wollte in einem Vortrag gesellschaftspolitische Schlussfolgerungen aus ihr ziehen. Freud, der sich kurz zuvor in seiner Schrift Die ‚kulturelle‘ Sexualmoral und die moderne Nervosität konträr geäußert hatte, setzte dem entgegen, dass dies nicht Aufgabe von Ärzten sei, und sorgte dafür, dass Gross aus der Psychoanalyse gedrängt und aus ihren Annalen getilgt wurde.[3] Einen ähnlich gelagerten Fall gab es in der Psychoanalyse nur noch einmal: den Ausschluss Wilhelm Reichs 1934.[4]"
 
 Wilhelm Reich ging nach Berlin und baute die reichsweite Organisation SexPol auf, um zusammen mit den Frauengruppen gegen die Strafbarkeit der Abtreibung schon den Jugendlichen den Zugang zu Aufklärung und Verhütungsmitteln zu ermöglichen, nach moralischen Auseinandersetzungen mit der Kommunistischen Partei und Angriffen durch die anwachsende Macht der Nazis gingen die meisten Mitwirkenden wie Ernest Bornemann ins Ausland.
 
