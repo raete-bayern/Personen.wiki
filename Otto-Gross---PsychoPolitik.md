@@ -2,10 +2,12 @@
 
 Vor gut 100 Jahren begann die Forschung an der Psyche, systematisiert durch Sigmund Freud und seinen Umkreis in Wien, der durchaus sehr politisch orientiert war, auch öffentliches Thema zu werden. Nach Anfeindungen aus der etablierten Ärzteschaft wurden Freud und die Kollegen in der Psychoanalytischen Gesellschaft vorsichtiger.
 
-Otto Gross, Freund von Johannes Nohl und Erich Mühsam, der ihm eine Zeitschrift finanzieren wollte, war einer der hoffnungsvollen Schüler Freuds, der sich quer durch die Szenen bewegte und seine Forschung auch in den Cafehäusern in Schwabing und am Monte Verità betrieb, die Folgen der Freien Liebe bearbeitete und die Folgen des ärztlich fast üblichen Kokains zu entziehen versuchte. 
+**Otto Gross, Freund von Johannes Nohl und Erich Mühsam**, der ihm eine Zeitschrift finanzieren wollte, war einer der hoffnungsvollen Schüler Freuds, der sich quer durch die Szenen bewegte und seine Forschung auch in den Cafehäusern in Schwabing und am Monte Verità betrieb, die Folgen der Freien Liebe bearbeitete und die Folgen des ärztlich fast üblichen Kokains zu entziehen versuchte. 
 
 Sein Vater, angesehener Kriminal-Jurist in Wien, ließ ihn 1913 in die Psychiatrie entführen, entmündigen und internieren, im Juli 1914 wurde er als genesen entlassen und arbeitete als Landsturm-Arzt.
-Ab 1915 war Gross Mitarbeiter der Zeitschrift Die freie Straße, zu der auch Max Herrmann-Neiße, Franz und Richard Oehring, Georg Schrimpf, Oskar Maria Graf und Elsa Schiemann beitrugen. 
+Ab 1915 war Gross Mitarbeiter der Zeitschrift **Die freie Straße**, zu der auch Max Herrmann-Neiße, Franz und Richard Oehring, Georg Schrimpf, Oskar Maria Graf und Elsa Schiemann beitrugen. 
+
+Otto Gross lieferte Beiträge für die Zeitschriften **Die Erde** und **Das Forum**, und er wechselte seine Wohnorte zwischen Graz, Wien und München. Im Oktober 1919 zog er nach Berlin, wo er bei Cläre und Franz Jung in Friedenau wohnte. Am 11. Februar 1920 wurde er unter Entzugssymptomen leidend in einem Durchgang zu einem Lagerhaus von Freunden – auch von Hans Walter Gruhle – aufgefunden und in eine Klinik nach Pankow gebracht, wo er zwei Tage später starb.
 
 Politisches Bewusstsein war schon gut 50 Jahre vorher in den Kreisen der Studierenden erwacht: Die Ideen von Bakunin und Marx in der Diskussion, die Fragen der parlamentarischen Umsetzung des Sozialismus, während die Sozialdemokratie durch und gegen die Sozialisten-Gesetze und Gewerkschaftsverbote anwuchs.
 
@@ -23,8 +25,12 @@ Parallel wuchs aus der Lebensreform auch die Reform-Pädagogik, in jüdischen In
 
 Vor 100 Jahren begann die Forschung an der Psyche auch an die höchst "elektrisierte" Öffentlichkeit zu kommen. Die Bilder aus der physikalischen Forschung wurden schnell über die Zeitungen in die allgemeine Sprache übernommen.
 
-Magnetismus war für alle mesmerisierend: Das damalige Wort für elektrische Ausstrahlung. Hypnose war auf der Bühne zu erleben, alle hatten plötzlich "Nerven", wenn auch nicht "wie Drahtseile.
-Nach Anfeindungen aus der etablierten Ärzteschaft wurde Freud vorsichtiger.
+###Mesmer's Ausstrahlung
+Mesmer hatte den Magnetismus um die elektische Spannung erforscht, und schnell wurde die Spannung auf die Menschen angewandt, als heilsame Wirkung versucht. Der Elektroschock ist uns in manchen Bereichen bis heute geblieben.
+
+Magnetismus war nun für alle mesmerisierend: Das damalige Wort für elektrische Ausstrahlung des Körpers wurde später Aura genannt. Hypnose war als inszenierte Show auf der Bühne zu erleben, alle hatten plötzlich "Nerven", wenn auch nicht "wie Drahtseile": die Vorstellung, es waren "Melde-Drähte" wie bei der Bahn oder elektische Leitungen, die damals oft noch durchbrannten, bis die "Sicherungen" erfunden wurden.
+
+Das Unterbewusste und die Behandlungsmethoden wie die "Redekur" auf der Couch, die Freud von Kollegen aufgegriffen hatte, bekamen alle möglichen Deutungen von außen, nur sehr selten von den Patienten selbst. 
 
 Otto Gross, Freund von Erich Mühsam, der ihm eine Zeitschrift finanzieren wollte, war einer der hoffnungsvollen Schüler Freuds, der sich quer durch die Szenen bewegte und seine Forschung auch in den Cafehäusern in Schwabing und am Monte Verità betrieb, bevor er in die Folgen des ärztlich fast üblichen Morphins geriet.
 Mühsam besprach mit ihm seine Sorgen in der Liebe, wie er in seinen Tagebüchern schreibt und die Fragen der freien Liebe, bis er mit Zenzl etwas Halt, aber doch nie ganz die Ruhe fand.
