@@ -3,8 +3,13 @@ Einige, wie Kurt Eisner sind nun allen geläufig, andere müssen erst noch entde
 Arbeiterführer, LiteratInnen, Minister, Soldaten-Räte, die Mitwirkenden der Frauenräte
 
 Erich Mühsam
+
 Gustav Landauer
+
 Sarah Sonja Lerch
+
 Otto Gross
+
 Ret Marut
+
 ...
