@@ -19,7 +19,7 @@ Ein erster früher Schwarz-Weiß-Film entstand: "NERVEN". Dramatisch beleuchtete
 
 Wilhelm Reich und die Gestalt-GründerInnen blieben an der politischen Spur, die bis zur Kritischen Psychologie auch die Kritische Theorie prägte, in vielen Ländern wichtiger als der dogmatische Marxismus.
 
-Parallel wuchs aus der Lebensreform auch die Reform-Pädagogik, in jüdischen Internaten gepflegt, mit den Jugendlichen ausgewandert ...
+Parallel wuchs aus der Lebensreform auch die Reform-Pädagogik, in jüdischen Internaten gepflegt, mit den Jugendlichen ausgewandert ...![mühsam_johannes_nohl_raphael_friedeberg_in_ascona](http://raete-muenchen.de/wp-content/uploads/2017/02/m%C3%BChsam_johannes_nohl_raphael_friedeberg_in_ascona_1905_a.jpg)
 
 Psycho-Politik könnte auch heute spannend sein, wenn gegen die Trauma der Anfeindungen und Ausgrenzung gemeinschaftlich gesprochen werden könnte. Wo? Anlaufpunkte und Ansätze sammeln …
 
