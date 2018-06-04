@@ -27,14 +27,14 @@ Psycho-Politik könnte auch heute spannend sein, wenn gegen die Trauma der Anfei
 
 Vor 100 Jahren begann die Forschung an der Psyche auch an die höchst "elektrisierte" Öffentlichkeit zu kommen. Die Bilder aus der physikalischen Forschung wurden schnell über die Zeitungen in die allgemeine Sprache übernommen.
 
-###Mesmer's Ausstrahlung
+### Mesmer's Ausstrahlung
 Mesmer hatte den Magnetismus um die elektische Spannung erforscht, und schnell wurde die Spannung auf die Menschen angewandt, als heilsame Wirkung versucht. Der Elektroschock ist uns in manchen Bereichen bis heute geblieben.
 
 Magnetismus war nun für alle mesmerisierend: Das damalige Wort für elektrische Ausstrahlung des Körpers wurde später Aura genannt. Hypnose war als inszenierte Show auf der Bühne zu erleben, alle hatten plötzlich "Nerven", wenn auch nicht "wie Drahtseile": die Vorstellung, es waren "Melde-Drähte" wie bei der Bahn oder elektische Leitungen, die damals oft noch durchbrannten, bis die "Sicherungen" erfunden wurden.
 
 Das Unterbewusste und die Behandlungsmethoden wie die "Redekur" auf der Couch, die Freud von Kollegen aufgegriffen hatte, bekamen alle möglichen Deutungen von außen, nur sehr selten von den Patienten selbst. 
 
-Otto Gross, Freund von Erich Mühsam, der ihm eine Zeitschrift finanzieren wollte, war einer der hoffnungsvollen Schüler Freuds, der sich quer durch die Szenen bewegte und seine Forschung auch in den Cafehäusern in Schwabing und am Monte Verità betrieb, bevor er in die Folgen des ärztlich fast üblichen Morphins geriet.
+Otto Gross, Freund von Johannes Nohl und Erich Mühsam, der ihm eine Zeitschrift finanzieren wollte, war einer der hoffnungsvollen Schüler Freuds, der sich quer durch die Szenen bewegte und seine Forschung auch in den Cafehäusern in Schwabing und am Monte Verità betrieb, bevor er in die Folgen des ärztlich fast üblichen Morphins geriet.
 Mühsam besprach mit ihm seine Sorgen in der Liebe, wie er in seinen Tagebüchern schreibt und die Fragen der freien Liebe, bis er mit Zenzl etwas Halt, aber doch nie ganz die Ruhe fand.
 
 "Am 26. und 27. April 1908 fand in Salzburg der 1. Psychoanalytische Kongress statt. Hier kam es zu einem wenig beachteten, aber folgenschweren Konflikt: Otto Gross, der sich als einer von wenigen Psychiatern schon seit Jahren öffentlich für Sigmund Freuds Lehre eingesetzt hatte, wollte in einem Vortrag gesellschaftspolitische Schlussfolgerungen aus ihr ziehen. Freud, der sich kurz zuvor in seiner Schrift Die ‚kulturelle‘ Sexualmoral und die moderne Nervosität konträr geäußert hatte, setzte dem entgegen, dass dies nicht Aufgabe von Ärzten sei, und sorgte dafür, dass Gross aus der Psychoanalyse gedrängt und aus ihren Annalen getilgt wurde.[3] Einen ähnlich gelagerten Fall gab es in der Psychoanalyse nur noch einmal: den Ausschluss Wilhelm Reichs 1934.[4]"
@@ -48,15 +48,18 @@ GESTALT ist in den USA das Fremdwort, das als Synonym für Hippie-Therapie in Gr
 
 Parallel wuchs aus der Bewegung der Lebensreform auch die Reform-Pädagogik, in jüdischen Internaten gepflegt, mit den Jugendlichen ausgewandert ...
 
-bisheriges:
+## bisheriges:
 Paul Goodman hatte mit Fritz Perls und Ralph Hefferline das Grundlagenwerk "Gestalttherapie" verfasst und war einer der schärfsten Kultur- und Schulkritiker der USA in den 60er Jahren: Growing up absurde, das Buch in deutsch erschienen als: Aufwachsen im Widerspruch. Über die Entfremdung der Jugend in der verwalteten Welt
 
-- das auch hier beeindruckte: Bis hierhin und darüber hinaus„Bis hierhin und darüber hinaus – Jugendhilfe zwischen politischer Anforderung und gesellschaftlicher Realität“ „Aufwachsen im Widerspruch – Jugendliche Lebenslagen angesichts ungewisser Zukunft“
+- das auch hier beeindruckte: Bis hierhin und darüber hinaus „Bis hierhin und darüber hinaus – Jugendhilfe zwischen politischer Anforderung und gesellschaftlicher Realität“ „Aufwachsen im Widerspruch – Jugendliche Lebenslagen angesichts ungewisser Zukunft“
 
 ## Quellen![Otto Gross](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Otto_Gross.jpg/170px-Otto_Gross.jpg)
 [http://www.ottogrossgesellschaft.com](http://www.ottogrossgesellschaft.com)
 
 Wikipedia [ Otto Gross – Wikipedia https://de.wikipedia.org/wiki/Otto_Gross]( Otto Gross – Wikipedia https://de.wikipedia.org/wiki/Otto_Gross)
+
+[http://www.psyalpha.net/biografien/otto-gross](http://www.psyalpha.net/biografien/otto-gross)
+
 
 **zukünftiges:**
 www.raete-muenchen.de
