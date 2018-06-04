@@ -28,7 +28,7 @@ Psycho-Politik könnte auch heute spannend sein, wenn gegen die Trauma der Anfei
 Vor 100 Jahren begann die Forschung an der Psyche auch an die höchst "elektrisierte" Öffentlichkeit zu kommen. Die Bilder aus der physikalischen Forschung wurden schnell über die Zeitungen in die allgemeine Sprache übernommen.
 
 ### Mesmer's Ausstrahlung
-Mesmer hatte den Magnetismus um die elektische Spannung erforscht, und schnell wurde die Spannung auf die Menschen angewandt, als heilsame Wirkung versucht. Der Elektroschock ist uns in manchen Bereichen bis heute geblieben.
+[Mesmer](https://de.wikipedia.org/wiki/Franz_Anton_Mesmer) hatte schon früher den Magnetismus um die elektische Spannung erforscht, und schnell wurde die Spannung auf die Menschen angewandt, als heilsame Wirkung versucht. Der Elektroschock ist uns in manchen Bereichen bis heute geblieben.
 
 Magnetismus war nun für alle mesmerisierend: Das damalige Wort für elektrische Ausstrahlung des Körpers wurde später Aura genannt. Hypnose war als inszenierte Show auf der Bühne zu erleben, alle hatten plötzlich "Nerven", wenn auch nicht "wie Drahtseile": die Vorstellung, es waren "Melde-Drähte" wie bei der Bahn oder elektische Leitungen, die damals oft noch durchbrannten, bis die "Sicherungen" erfunden wurden.
 
