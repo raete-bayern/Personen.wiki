@@ -2,7 +2,16 @@
 
 Vor 100 Jahren begann die Forschung an der Psyche, systematisiert durch Sigmund Freud und seinen Umkreis in Wien, der durchaus sehr politisch orientiert war. Nach Anfeindungen aus der etablierten Ärzteschaft wurde er vorsichtiger.
 
-Otto Gross, Freund von Erich Mühsam, der ihm eine Zeitschrift finanzieren wollte, war einer der hoffnungsvollen Schüler Freuds, der sich quer durch die Szenen bewegte und seine Forschung auch in den Cafehäusern in Schwabing und am Monte Verità betrieb, bevor er in die Folgen des ärztlich fast üblichen Morphins geriet.
+Otto Gross, Freund von Erich Mühsam, der ihm eine Zeitschrift finanzieren wollte, war einer der hoffnungsvollen Schüler Freuds, der sich quer durch die Szenen bewegte und seine Forschung auch in den Cafehäusern in Schwabing und am Monte Verità betrieb, die Folgen der Freien Liebe bearbeitete und bevor er in die Folgen des ärztlich fast üblichen Morphins geriet.
+
+Sein Vater, angesehener Kriminal-Jurist in Wien, ließ ihn in die Psychiatrie entführen, 
+
+Politisches Bewusstsein war schon gut 50 Jahre vorher in den Kreisen der Studierenden erwacht: Die Ideen von Bakunin und Marx in der Diskussion, die Fragen der parlamentarischen Umsetzung des Sozialismus, während die Sozialdemokratie durch und gegen die Sozialisten-Gesetze und Gewerkschaftsverbote anwuchs.
+
+Die Frauenbewegung und die vielen pazifistischen Gruppen kämpften um ihre Rechte: Während die meisten Dienstboten noch nicht lesen und schreiben konnten, verbreiteten Magazine und Zeitschriften trotz der Zensur die Ideen der Gleichberechtigung. Die Psycho-Analyse war durch die Ärzteschaft natürlich erst mal der Oberschicht vorbehalten, doch wuchs um so mehr die öffentliche Spekulation in den Zeitungen. 
+
+Ein erster früher Schwarz-Weiß-Film entstand: "NERVEN". Dramatisch beleuchtete er die Überreizung der angespannten Zeit,  
+
 
 Wilhelm Reich und die Gestalt-GründerInnen blieben an der politischen Spur, die bis zur Kritischen Psychologie auch die Kritische Theorie prägte, in vielen Ländern wichtiger als der dogmatische Marxismus.
 
@@ -32,6 +41,12 @@ Paul Goodman hatte mit Fritz Perls und Ralph Hefferline das Grundlagenwerk "Gest
 
 - das auch hier beeindruckte: Bis hierhin und darüber hinaus„Bis hierhin und darüber hinaus – Jugendhilfe zwischen politischer Anforderung und gesellschaftlicher Realität“ „Aufwachsen im Widerspruch – Jugendliche Lebenslagen angesichts ungewisser Zukunft“
 
-zukünftiges:
+## Quellen![Otto Gross](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Otto_Gross.jpg/170px-Otto_Gross.jpg)
+[http://www.ottogrossgesellschaft.com](http://www.ottogrossgesellschaft.com)
+
+Wikipedia [ Otto Gross – Wikipedia https://de.wikipedia.org/wiki/Otto_Gross]( Otto Gross – Wikipedia https://de.wikipedia.org/wiki/Otto_Gross)
+
+**zukünftiges:**
 www.raete-muenchen.de
+
 www.plenum-R.org
