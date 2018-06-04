@@ -1,14 +1,16 @@
-Politisches Bewusstsein und Psycho-Analyse seit 100 Jahren: Otto Gross
-Vor 100 Jahren begann die Forschung an der Psyche, systematisiert durch Sigmund Freud und seinen Umkreis in Wien, der durchaus sehr politisch orientiert war.
-Nach Anfeindungen aus der etablierten Ärzteschaft wurde er vorsichtiger.
+## Politisches Bewusstsein und Psycho-Analyse seit 100 Jahren: Otto Gross
+
+Vor 100 Jahren begann die Forschung an der Psyche, systematisiert durch Sigmund Freud und seinen Umkreis in Wien, der durchaus sehr politisch orientiert war. Nach Anfeindungen aus der etablierten Ärzteschaft wurde er vorsichtiger.
+
 Otto Gross, Freund von Erich Mühsam, der ihm eine Zeitschrift finanzieren wollte, war einer der hoffnungsvollen Schüler Freuds, der sich quer durch die Szenen bewegte und seine Forschung auch in den Cafehäusern in Schwabing und am Monte Verità betrieb, bevor er in die Folgen des ärztlich fast üblichen Morphins geriet.
-Wilhelm Reich und die Gestalt-GründerInnen blieben an der politischen Spur, die bis zur Kritischen Psychologie auch die Kritische Theorie prägte.
+
+Wilhelm Reich und die Gestalt-GründerInnen blieben an der politischen Spur, die bis zur Kritischen Psychologie auch die Kritische Theorie prägte, in vielen Ländern wichtiger als der dogmatische Marxismus.
+
 Parallel wuchs aus der Lebensreform auch die Reform-Pädagogik, in jüdischen Internaten gepflegt, mit den Jugendlichen ausgewandert ...
 
+## Politisches Bewusstsein und Psycho-Analyse seit 100 Jahren: Otto Gross
 
-Politisches Bewusstsein und Psycho-Analyse seit 100 Jahren: Otto Gross
-Vor 100 Jahren begann die Forschung an der Psyche, systematisiert durch Sigmund Freud und seinen Umkreis in Wien, der durchaus sehr politisch orientiert war, auch an die höchst "elektrisierte" Öffentlichkeit zu kommen.
-Bilder aus der physikalischen Forschung wurden schnell über die Zeitungen in die allgemeine Sprache übernommen.
+Vor 100 Jahren begann die Forschung an der Psyche auch an die höchst "elektrisierte" Öffentlichkeit zu kommen. Die Bilder aus der physikalischen Forschung wurden schnell über die Zeitungen in die allgemeine Sprache übernommen.
 
 Magnetismus war für alle mesmerisierend: Das damalige Wort für elektrische Ausstrahlung. Hypnose war auf der Bühne zu erleben, alle hatten plötzlich "Nerven", wenn auch nicht "wie Drahtseile.
 Nach Anfeindungen aus der etablierten Ärzteschaft wurde Freud vorsichtiger.
