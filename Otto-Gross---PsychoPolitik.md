@@ -21,6 +21,8 @@ Wilhelm Reich und die Gestalt-GründerInnen blieben an der politischen Spur, die
 
 Parallel wuchs aus der Lebensreform auch die Reform-Pädagogik, in jüdischen Internaten gepflegt, mit den Jugendlichen ausgewandert ...
 
+Psycho-Politik könnte auch heute spannend sein, wenn gegen die Trauma der Anfeindungen und Ausgrenzung gemeinschaftlich gesprochen werden könnte. Wo? Anlaufpunkte und Ansätze sammeln …
+
 ## Politisches Bewusstsein und Psycho-Analyse seit 100 Jahren: Otto Gross
 
 Vor 100 Jahren begann die Forschung an der Psyche auch an die höchst "elektrisierte" Öffentlichkeit zu kommen. Die Bilder aus der physikalischen Forschung wurden schnell über die Zeitungen in die allgemeine Sprache übernommen.
