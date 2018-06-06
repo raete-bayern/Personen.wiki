@@ -56,7 +56,7 @@ Paul Goodman hatte mit Fritz Perls und Ralph Hefferline das Grundlagenwerk "Gest
 ## Quellen![Otto Gross](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Otto_Gross.jpg/170px-Otto_Gross.jpg)
 [http://www.ottogrossgesellschaft.com](http://www.ottogrossgesellschaft.com)
 
-[www.ottogross.de](http://www.ottogross.de) www.ottogross.de
+[www.ottogross.de](http://www.ottogross.de) ist ein enorm reichhaltiges Wordpress-Blog mit vielen Quellen und Inhalten www.ottogross.de
 
 https://ottogross.org/ war für einen russischen Kongreß 2017 und beinhaltet Bibliografien und einen Film und russische Links https://ottogross.org/
 
