@@ -58,6 +58,8 @@ Paul Goodman hatte mit Fritz Perls und Ralph Hefferline das Grundlagenwerk "Gest
 
 [www.ottogross.de](http://www.ottogross.de) www.ottogross.de
 
+https://ottogross.org/ war für einen russischen Kongreß 2017 und beinhaltet Bibliografien und einen Film und russische Links https://ottogross.org/
+
 Wikipedia [ Otto Gross – Wikipedia https://de.wikipedia.org/wiki/Otto_Gross]( Otto Gross – Wikipedia https://de.wikipedia.org/wiki/Otto_Gross)
 
 [http://www.psyalpha.net/biografien/otto-gross](http://www.psyalpha.net/biografien/otto-gross)
