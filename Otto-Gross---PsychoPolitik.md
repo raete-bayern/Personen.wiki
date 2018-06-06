@@ -55,6 +55,7 @@ Paul Goodman hatte mit Fritz Perls und Ralph Hefferline das Grundlagenwerk "Gest
 
 ## Quellen![Otto Gross](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Otto_Gross.jpg/170px-Otto_Gross.jpg)
 [http://www.ottogrossgesellschaft.com](http://www.ottogrossgesellschaft.com)
+[ www.ottogross.de](http://www.ottogross.de)
 
 Wikipedia [ Otto Gross – Wikipedia https://de.wikipedia.org/wiki/Otto_Gross]( Otto Gross – Wikipedia https://de.wikipedia.org/wiki/Otto_Gross)
 
