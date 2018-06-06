@@ -67,6 +67,13 @@ Wikipedia [ Otto Gross – Wikipedia https://de.wikipedia.org/wiki/Otto_Gross]( 
 https://autismusjournal.wordpress.com/2018/06/01/autoritaet-und-autismus/
 Otto Gross’ Einsamkeit als Vorarbeit der Revolution.
 
+https://www.derstandard.de/story/2000080411649/pionier-kommune-monte-verita-nackt-in-der-sonne
+
+Pionier-Kommune Monte Verità: Nackt in der Sonne
+
+Vieles, was Kommunen der Siebzigerjahre ausmachte, war auf dem Monte Verità schon Praxis: Bewusste Ernährung, Körperkult und Naturnähe. Jetzt ist die Ausstellung über das Pionierprojekt wieder zugänglich
+Clarissa Stadler 26. Mai 2018 im Standard: https://www.derstandard.de/story/200008041
+
 **zukünftiges:**
 www.raete-muenchen.de
 
