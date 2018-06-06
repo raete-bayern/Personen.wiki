@@ -64,6 +64,8 @@ Wikipedia [ Otto Gross – Wikipedia https://de.wikipedia.org/wiki/Otto_Gross]( 
 
 [http://www.psyalpha.net/biografien/otto-gross](http://www.psyalpha.net/biografien/otto-gross)
 
+https://autismusjournal.wordpress.com/2018/06/01/autoritaet-und-autismus/
+Otto Gross’ Einsamkeit als Vorarbeit der Revolution.
 
 **zukünftiges:**
 www.raete-muenchen.de
